@@ -37,6 +37,7 @@
   "dependencies": {
     "@afcms/avro-zod": "^2.1.0",
     "@afcms/cowsay-ng": "^0.1.4",
+    "@afcms/schema-to-zod": "^0.1.0",
     "@afcms/shell-config": "^0.0.6",
     "@afcms/skills": "^0.0.4",
     "@afcms/vite-plugin-opensearch": "^0.2.4",
@@ -45,7 +46,7 @@
   "devDependencies": {
     "husky": "^9.1.7",
     "node-modules-inspector": "^2.7.0",
-    "oxfmt": "^0.81.0"
+    "oxfmt": "^0.82.0"
   },
   "devEngines": {
     "packageManager": {
