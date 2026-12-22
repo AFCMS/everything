@@ -45,8 +45,8 @@
   },
   "devDependencies": {
     "husky": "^9.1.7",
-    "node-modules-inspector": "^2.7.0",
-    "oxfmt": "^0.82.0"
+    "node-modules-inspector": "^2.8.0",
+    "oxfmt": "^0.84.0"
   },
   "devEngines": {
     "packageManager": {
